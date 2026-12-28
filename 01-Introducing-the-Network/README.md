@@ -1,14 +1,15 @@
 # Module 01: Introducing the Network
 
 **Status:** Completed — Module Exam passed  
+**Completion date:** 2026-12-28  
 **Cisco topics:** 1.1–1.9  
-**Module Exam:** 100% (20 questions; passing threshold 70%)
+**Module Exam:** Passed — 100% (20 questions; passing threshold 70%) on 2026-12-28
 
 ## Learning objectives
 
 Module objective: Explain the advances in modern network technologies.
 
-Topics studied so far:
+Topics completed:
 
 - **1.1 The Connected Network World:** Everyday connected activities; why network technologies evolve; trusted sources, evidence checking, and responsible AI use.
 - **1.2 Network Components:** Clients and servers; peer-to-peer networks; end devices/hosts; intermediary devices; copper, fiber, and wireless media.
@@ -105,7 +106,7 @@ Cisco's Topic 1.7 subsections reviewed so far:
 
 ## Practical work
 
-- Cisco NetAcad activities for topics 1.1–1.6 were completed.
+- Cisco NetAcad course sections 1.1–1.9 were completed.
 - The Topic 1.3 “Build a Network of Networks” topology activity was completed successfully.
 - The Topic 1.4 Internet access technology matching activity was completed successfully.
 - The Topic 1.5 reliable-network requirements activity was completed with **8/8 correct**.
@@ -136,6 +137,6 @@ Key corrections reinforced:
 - Compared DSL, cable, fixed wireless, satellite, cellular, and fiber.
 - Correctly classified all eight reliable-network scenarios (8/8).
 - Completed the Topic 1.6 course section (10/10) and final dependency activity (6/6).
-- Completed the Topic 1.7.5 security-decision activity (6/6); the overall Topic 1.7 section remained at 4/5 in Cisco's outline at the time of capture.
+- Completed the Topic 1.7.5 security-decision activity (6/6); subsequently completed the remaining Module 1 course sequence and passed the separate Module Exam.
 - **Module Exam result:** 100% (20 questions; passing threshold 70%). Screenshot evidence confirms the exam was passed.
 - **Module 1 outcome:** Completed. Continue to Module 2 — Networks, Protocols, and Models.
