@@ -1,8 +1,8 @@
 # Module 01: Introducing the Network
 
 **Status:** In progress  
-**Cisco topics studied:** 1.1–1.6  
-**Next topic:** 1.7 — Network Security
+**Cisco topics studied:** 1.1–1.6; Topic 1.7 in progress  
+**Next topic:** Finish Topic 1.7 — Network Security
 
 ## Learning objectives
 
@@ -81,6 +81,20 @@ Areas covered in Cisco's topic:
 
 **Activity result:** Completed Cisco's 1.6.10 “What Happens When the Network Changes?” activity, with 6 of 6 scenarios completed. The scenarios reinforced how loss of connectivity affects cloud-dependent services, how inconsistent connections affect real-time collaboration, how local processing can continue when a remote connection disappears, how device identity and access policy differ, how disconnected physical devices lose data exchange, and how traffic leaving an access point depends on the wider network infrastructure.
 
+### 1.7 — Network Security (in progress)
+
+Cisco's Topic 1.7 subsections reviewed so far:
+
+- **1.7.1 End-Device Threats, Impacts, and Protection**
+- **1.7.2 Protecting the Network Edge and Internal Network**
+- **1.7.3 Where's Your Network Edge?**
+- **1.7.4 Malicious and Accidental Security Breaches**
+- **1.7.5 Make the Security Call:** Completed the six-scenario activity (6/6). The activity required identifying the protection focus (network edge or internal network), distinguishing malicious from accidental incidents, and selecting the best-fit protection for a risk.
+
+**Security principle reinforced:** No single security measure can stop every threat. Effective protection combines technology, security policies, and informed users in layers (defense in depth).
+
+**Progress qualification:** The Cisco course outline showed Topic 1.7 at 4/5 when the screenshots were captured. Although the 1.7.5 activity itself showed 6/6 scenarios complete, the overall Topic 1.7 section was not yet marked complete. Do not count Topic 1.7 as finished until Cisco marks the full section complete.
+
 ## Practical work
 
 - Cisco NetAcad activities for topics 1.1–1.6 were completed.
@@ -93,7 +107,7 @@ Areas covered in Cisco's topic:
 
 ## Verification and troubleshooting
 
-Guided understanding checks and Cisco activities were completed for topics 1.1–1.6.
+Guided understanding checks and Cisco activities were completed for topics 1.1–1.6. Topic 1.7 is in progress; its six-scenario security activity was completed with 6/6.
 
 Key corrections reinforced:
 - Client/server describes the role in a particular communication; end device describes a device category.
@@ -114,5 +128,6 @@ Key corrections reinforced:
 - Compared DSL, cable, fixed wireless, satellite, cellular, and fiber.
 - Correctly classified all eight reliable-network scenarios (8/8).
 - Completed the Topic 1.6 course section (10/10) and final dependency activity (6/6).
-- **Current assessment:** Topics 1.1–1.6 have passed guided checks/activities. The full module is not complete.
-- **Next:** Study 1.7 — Network Security, then continue in the official sequence.
+- Completed the Topic 1.7.5 security-decision activity (6/6); the overall Topic 1.7 section remained at 4/5 in Cisco's outline at the time of capture.
+- **Current assessment:** Topics 1.1–1.6 have passed guided checks/activities. Topic 1.7 is in progress; do not mark it complete until Cisco's section status confirms completion. The full module is not complete.
+- **Next:** Finish Topic 1.7 — Network Security, then continue in the official sequence.
