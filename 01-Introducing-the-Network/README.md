@@ -1,8 +1,8 @@
 # Module 01: Introducing the Network
 
-**Status:** In progress  
-**Cisco topics studied:** 1.1–1.6, 1.8, and 1.9; Topic 1.7 status requires confirmation  
-**Next:** Verify Topic 1.7 status and complete the separate Module Exam
+**Status:** Completed — Module Exam passed  
+**Cisco topics:** 1.1–1.9  
+**Module Exam:** 100% (20 questions; passing threshold 70%)
 
 ## Learning objectives
 
@@ -81,7 +81,7 @@ Areas covered in Cisco's topic:
 
 **Activity result:** Completed Cisco's 1.6.10 “What Happens When the Network Changes?” activity, with 6 of 6 scenarios completed. The scenarios reinforced how loss of connectivity affects cloud-dependent services, how inconsistent connections affect real-time collaboration, how local processing can continue when a remote connection disappears, how device identity and access policy differ, how disconnected physical devices lose data exchange, and how traffic leaving an access point depends on the wider network infrastructure.
 
-### 1.7 — Network Security (in progress)
+### 1.7 — Network Security
 
 Cisco's Topic 1.7 subsections reviewed so far:
 
@@ -93,7 +93,7 @@ Cisco's Topic 1.7 subsections reviewed so far:
 
 **Security principle reinforced:** No single security measure can stop every threat. Effective protection combines technology, security policies, and informed users in layers (defense in depth).
 
-**Progress qualification:** The Cisco course outline showed Topic 1.7 at 4/5 when the screenshots were captured. Although the 1.7.5 activity itself showed 6/6 scenarios complete, the overall Topic 1.7 section was not yet marked complete. Do not count Topic 1.7 as finished until Cisco marks the full section complete.
+**Completion evidence:** The six-scenario 1.7.5 activity was completed with 6/6. The course outline initially showed 4/5 before this final activity; the user subsequently completed the activity and proceeded to the remaining Module 1 sections and passed the separate Module Exam.
 
 ### 1.8 — The IT Professional
 
@@ -101,7 +101,7 @@ Cisco's Topic 1.7 subsections reviewed so far:
 
 ### 1.9 — Summary
 
-**Cisco course status:** Completed (5/5), including the Module Quiz. The separate **Module Exam — Introducing the Network** appears as its own course-outline item and must be verified independently.
+**Cisco course status:** Completed (5/5), including the Module Quiz.
 
 ## Practical work
 
@@ -115,7 +115,7 @@ Cisco's Topic 1.7 subsections reviewed so far:
 
 ## Verification and troubleshooting
 
-Guided understanding checks and Cisco activities were completed for topics 1.1–1.6. Topic 1.7.5's security activity was completed with 6/6, but the full Topic 1.7 completion status still needs confirmation. Cisco shows Topic 1.8 (4/4) and Topic 1.9 (5/5, including the Module Quiz) completed. The separate Module Exam has not yet been confirmed.
+Topics 1.1–1.9 were completed in the Cisco course sequence. The separate Module Exam — Introducing the Network was completed with a score of 100% (20 questions; 70% required to pass).
 
 Key corrections reinforced:
 - Client/server describes the role in a particular communication; end device describes a device category.
@@ -137,5 +137,5 @@ Key corrections reinforced:
 - Correctly classified all eight reliable-network scenarios (8/8).
 - Completed the Topic 1.6 course section (10/10) and final dependency activity (6/6).
 - Completed the Topic 1.7.5 security-decision activity (6/6); the overall Topic 1.7 section remained at 4/5 in Cisco's outline at the time of capture.
-- **Current assessment:** Cisco shows Topics 1.1–1.6, 1.8 (4/4), and 1.9 (5/5, including the Module Quiz) completed. Topic 1.7's full completion status is not yet confirmed from the available screenshots. The separate Module Exam remains to be verified.
-- **Next:** Confirm Topic 1.7 status and complete the separate Module Exam before declaring Module 1 complete.
+- **Module Exam result:** 100% (20 questions; passing threshold 70%). Screenshot evidence confirms the exam was passed.
+- **Module 1 outcome:** Completed. Continue to Module 2 — Networks, Protocols, and Models.
