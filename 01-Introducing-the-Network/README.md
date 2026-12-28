@@ -1,8 +1,8 @@
 # Module 01: Introducing the Network
 
 **Status:** In progress  
-**Cisco topics studied:** 1.1–1.6; Topic 1.7 in progress  
-**Next topic:** Finish Topic 1.7 — Network Security
+**Cisco topics studied:** 1.1–1.6, 1.8, and 1.9; Topic 1.7 status requires confirmation  
+**Next:** Verify Topic 1.7 status and complete the separate Module Exam
 
 ## Learning objectives
 
@@ -95,6 +95,14 @@ Cisco's Topic 1.7 subsections reviewed so far:
 
 **Progress qualification:** The Cisco course outline showed Topic 1.7 at 4/5 when the screenshots were captured. Although the 1.7.5 activity itself showed 6/6 scenarios complete, the overall Topic 1.7 section was not yet marked complete. Do not count Topic 1.7 as finished until Cisco marks the full section complete.
 
+### 1.8 — The IT Professional
+
+**Cisco course status:** Completed (4/4). This section covers professional roles and opportunities in the networking field. Detailed notes from the subsection have not yet been captured.
+
+### 1.9 — Summary
+
+**Cisco course status:** Completed (5/5), including the Module Quiz. The separate **Module Exam — Introducing the Network** appears as its own course-outline item and must be verified independently.
+
 ## Practical work
 
 - Cisco NetAcad activities for topics 1.1–1.6 were completed.
@@ -107,7 +115,7 @@ Cisco's Topic 1.7 subsections reviewed so far:
 
 ## Verification and troubleshooting
 
-Guided understanding checks and Cisco activities were completed for topics 1.1–1.6. Topic 1.7 is in progress; its six-scenario security activity was completed with 6/6.
+Guided understanding checks and Cisco activities were completed for topics 1.1–1.6. Topic 1.7.5's security activity was completed with 6/6, but the full Topic 1.7 completion status still needs confirmation. Cisco shows Topic 1.8 (4/4) and Topic 1.9 (5/5, including the Module Quiz) completed. The separate Module Exam has not yet been confirmed.
 
 Key corrections reinforced:
 - Client/server describes the role in a particular communication; end device describes a device category.
@@ -129,5 +137,5 @@ Key corrections reinforced:
 - Correctly classified all eight reliable-network scenarios (8/8).
 - Completed the Topic 1.6 course section (10/10) and final dependency activity (6/6).
 - Completed the Topic 1.7.5 security-decision activity (6/6); the overall Topic 1.7 section remained at 4/5 in Cisco's outline at the time of capture.
-- **Current assessment:** Topics 1.1–1.6 have passed guided checks/activities. Topic 1.7 is in progress; do not mark it complete until Cisco's section status confirms completion. The full module is not complete.
-- **Next:** Finish Topic 1.7 — Network Security, then continue in the official sequence.
+- **Current assessment:** Cisco shows Topics 1.1–1.6, 1.8 (4/4), and 1.9 (5/5, including the Module Quiz) completed. Topic 1.7's full completion status is not yet confirmed from the available screenshots. The separate Module Exam remains to be verified.
+- **Next:** Confirm Topic 1.7 status and complete the separate Module Exam before declaring Module 1 complete.
