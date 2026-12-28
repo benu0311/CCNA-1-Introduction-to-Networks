@@ -1,8 +1,8 @@
 # Module 01: Introducing the Network
 
 **Status:** In progress  
-**Cisco topics studied:** 1.1–1.5  
-**Next topic:** 1.6 — Networks for Today and Tomorrow
+**Cisco topics studied:** 1.1–1.6  
+**Next topic:** 1.7 — Network Security
 
 ## Learning objectives
 
@@ -14,7 +14,8 @@ Topics studied so far:
 - **1.2 Network Components:** Clients and servers; peer-to-peer networks; end devices/hosts; intermediary devices; copper, fiber, and wireless media.
 - **1.3 Networks From LANs to the Internet:** Networks of different sizes; home, SOHO, enterprise and Internet; LANs and interconnected organizational LANs; network boundaries and ISP interconnection.
 - **1.4 Internet Connections:** Internet access technologies covered include DSL, cable, fixed wireless, LEO satellite, cellular, and fiber.
-- **1.5 Reliable Networks:** Four basic requirements of reliable networks: fault tolerance, scalability, quality of service (QoS), and security.
+- **1.5 Reliable Networks:** Fault tolerance, scalability, quality of service (QoS), and security.
+- **1.6 Networks for Today and Tomorrow:** Network dependencies of streaming, real-time collaboration, cloud services, managed work devices, AI/data-intensive applications, IoT/OT, cybersecurity/Zero Trust, and wireless-first networking.
 
 ## Original notes
 
@@ -60,20 +61,39 @@ Cisco identifies four basic requirements of a reliable network:
 3. **Quality of Service (QoS):** Network traffic can be managed and prioritized so that time-sensitive or important applications receive suitable treatment when resources are constrained. For example, voice traffic may need priority over large background file transfers.
 4. **Security:** Network infrastructure, devices, services, and data are protected from unauthorized access, misuse, and threats. Public services should be reachable by intended users without exposing protected internal systems.
 
-**Scenario activity:** Completed Cisco's eight-scenario “What Does This Network Need?” activity with 8/8 correct. Scenarios tested identifying the primary requirement in situations involving organizational growth, service continuity during resource constraints, public access with internal protection, and voice traffic competing with large file transfers, among others.
+**Scenario activity:** Completed Cisco's eight-scenario “What Does This Network Need?” activity with 8/8 correct.
+
+### 1.6 — Networks for Today and Tomorrow
+
+Modern applications and organizational workflows depend on network infrastructure, even when the user interface makes a service appear self-contained.
+
+Areas covered in Cisco's topic:
+
+- **Network as essential infrastructure:** Connectivity underpins access to services, communication, and data exchange.
+- **Video on demand and live streaming:** Depend on sufficient bandwidth and stable connectivity; live services are particularly sensitive to delay and disruption.
+- **Real-time communications and collaboration:** Voice/video meetings require timely packet delivery, low latency, and minimal packet loss or jitter.
+- **Cloud services:** Applications, storage, and processing hosted remotely depend on network reachability and service availability.
+- **Managed work devices:** Organizations use centralized management, identity, configuration, and security policies to administer endpoint devices.
+- **AI and data-intensive applications:** May depend on access to remote compute, large datasets, cloud platforms, and high-capacity data movement. Not every AI task is cloud-based; some processing can occur locally.
+- **IoT and operational technology (OT):** Connected sensors, devices, and control systems exchange operational data; availability, security, and sometimes real-time behavior are important.
+- **Cybersecurity and Zero Trust:** Access decisions should be based on verified identity, device context, policy, and least privilege rather than automatically trusting a user or device because it is inside a network.
+- **Wireless-first networking:** Wireless access is a primary connectivity method for many users and devices, while still depending on access points, switching, routing, and upstream network services.
+
+**Activity result:** Completed Cisco's 1.6.10 “What Happens When the Network Changes?” activity, with 6 of 6 scenarios completed. The scenarios reinforced how loss of connectivity affects cloud-dependent services, how inconsistent connections affect real-time collaboration, how local processing can continue when a remote connection disappears, how device identity and access policy differ, how disconnected physical devices lose data exchange, and how traffic leaving an access point depends on the wider network infrastructure.
 
 ## Practical work
 
-- Cisco NetAcad activities for topics 1.1–1.5 were completed.
+- Cisco NetAcad activities for topics 1.1–1.6 were completed.
 - The Topic 1.3 “Build a Network of Networks” topology activity was completed successfully.
 - The Topic 1.4 Internet access technology matching activity was completed successfully.
 - The Topic 1.5 reliable-network requirements activity was completed with **8/8 correct**.
+- The Topic 1.6 course section was completed (**10/10**); final dependency activity completed (**6/6 scenarios**).
 - **Packet Tracer:** No Packet Tracer lab has been recorded for this module yet.
 - **Evidence:** Cisco activity screenshots were reviewed in the study conversation. They have not yet been uploaded to this repository.
 
 ## Verification and troubleshooting
 
-Guided understanding checks were completed for topics 1.1–1.4. Topic 1.5's eight-scenario activity was completed with all answers correct.
+Guided understanding checks and Cisco activities were completed for topics 1.1–1.6.
 
 Key corrections reinforced:
 - Client/server describes the role in a particular communication; end device describes a device category.
@@ -81,7 +101,9 @@ Key corrections reinforced:
 - An organization may be described as having multiple individual LANs or one overall interconnected local network, depending on the level of description.
 - A peer becoming unavailable does not necessarily make the whole P2P network fail.
 - Bandwidth is capacity; throughput is the achieved data rate.
-- Fault tolerance, scalability, QoS, and security address different network reliability needs; identify the primary requirement from the scenario rather than choosing based on a device or technology name.
+- Fault tolerance, scalability, QoS, and security address different network reliability needs.
+- A service can depend on remote network resources even when its user interface appears local. Local processing may continue after a remote connection fails, but cloud-dependent features may not.
+- Zero Trust emphasizes verification and policy-based access rather than implicit trust based only on network location.
 
 ## Knowledge check and reflection
 
@@ -91,5 +113,6 @@ Key corrections reinforced:
 - Explained why routers interconnect separate IP networks and how an ISP relates to the Internet.
 - Compared DSL, cable, fixed wireless, satellite, cellular, and fiber.
 - Correctly classified all eight reliable-network scenarios (8/8).
-- **Current assessment:** Topics 1.1–1.5 have passed guided checks/activities. The full module is not complete.
-- **Next:** Study 1.6 — Networks for Today and Tomorrow, then continue in the official Cisco sequence.
+- Completed the Topic 1.6 course section (10/10) and final dependency activity (6/6).
+- **Current assessment:** Topics 1.1–1.6 have passed guided checks/activities. The full module is not complete.
+- **Next:** Study 1.7 — Network Security, then continue in the official sequence.
