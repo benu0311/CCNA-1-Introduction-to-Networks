@@ -4,7 +4,7 @@ A practical learning portfolio documenting my progress through **Cisco Networkin
 
 This repository is where I will turn course concepts into evidence of understanding through original notes, network diagrams, Packet Tracer activities, device configurations, verification results, and troubleshooting documentation.
 
-> **Learning status:** Beginning Module 1 — Introducing the Network. This repository is a work in progress. Module completion and practical competence will be recorded only after I have completed and independently demonstrated the relevant work.
+> **Learning status (28 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module Exam was passed with **100%** (70% required). Next in the official sequence: Module 2 — Networks, Protocols, and Models. Practical Packet Tracer lab evidence for Module 1 has not yet been recorded; course completion and practical competence are tracked separately.
 
 ## Learning objectives
 
@@ -18,8 +18,8 @@ This repository is where I will turn course concepts into evidence of understand
 
 | # | Module | Status |
 |---:|---|---|
-| 01 | Introducing the Network | In progress |
-| 02 | Networks, Protocols, and Models | Not started |
+| 01 | Introducing the Network | **Completed — Module Exam 100%** |
+| 02 | Networks, Protocols, and Models | Next — not yet started |
 | 03 | The Physical Layer | Not started |
 | 04 | Number Systems | Not started |
 | 05 | The Data Link Layer | Not started |
