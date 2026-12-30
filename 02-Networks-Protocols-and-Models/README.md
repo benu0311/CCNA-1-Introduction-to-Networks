@@ -3,7 +3,7 @@
 **Status:** In progress  
 **Latest checkpoint:** Cisco sections 2.0–2.5 completed  
 **Next lesson:** 2.6 — Data Encapsulation  
-**Latest course-outline progress:** 55% (as shown in the user's Cisco NetAcad screenshot on 2026-12-30)
+**Last recorded overall course progress:** 55% (captured before section 2.5 completion; current overall percentage not yet captured)
 
 ## Module objective
 
