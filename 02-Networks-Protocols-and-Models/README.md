@@ -1,23 +1,106 @@
 # Module 02: Networks, Protocols, and Models
 
-**Status:** Not started
+**Status:** In progress  
+**Latest checkpoint:** Cisco sections 2.0–2.3 completed  
+**Next lesson:** 2.4 — Standards Organizations  
+**Latest course-outline progress:** 44% (as shown in the user's Cisco NetAcad screenshot on 2026-12-30)
 
-## Learning objectives
+## Module objective
 
-_Add the specific objectives covered as the module is studied._
+Explain how network protocols enable devices to access local and remote network resources.
+
+## Official topic sequence and current status
+
+| Cisco section | Topic | Status |
+|---|---|---|
+| 2.0 | Introduction | **Completed — 3/3** |
+| 2.1 | Device Communication Rules | **Completed — 5/5** |
+| 2.2 | Protocols | **Completed — 3/3** |
+| 2.3 | Protocol Suites | **Completed — 6/6** |
+| 2.4 | Standards Organizations | Next — not started |
+| 2.5 | Reference Models | Not started |
+| 2.6 | Data Encapsulation | Not started |
+| 2.7 | IP and Ethernet Primer | Not started |
+| 2.8 | Summary | Not started |
 
 ## Original notes
 
-_Notes and explanations written in my own words._
+### 2.0 — Introduction
+
+The module focuses on how network protocols allow devices to access local and remote network resources. Its sequence moves from communication rules and protocols to protocol suites, standards organizations, reference models, encapsulation, and the IP/Ethernet foundations.
+
+### 2.1 — Device Communication Rules
+
+Communication requires shared rules. Human communication can use context, gestures, and facial expressions, but network devices rely on explicit and compatible protocol rules.
+
+Seven rule categories reviewed:
+
+1. **Addressing:** Identifies the source and intended destination.
+2. **Encoding:** Represents information in a form that devices can transmit and interpret.
+3. **Formatting:** Defines the structure and order of information.
+4. **Size:** Limits how much data is carried in a transmitted unit.
+5. **Timing:** Controls when and how quickly data is sent and how long responses are awaited.
+6. **Delivery:** Determines whether information is sent to one device, a group, or all devices.
+7. **Error handling:** Defines how missing, damaged, or unsuccessfully delivered information is handled.
+
+Not every protocol defines all seven rule categories. Different protocols provide different functions and work together.
+
+**Activity evidence:** Completed Cisco's “The Breakdown” activity, restoring seven independent communication exchanges by identifying missing protocol rules and verifying recovery.
+
+**Reinforcement:** Correctly identified encoding as the rule category involved when devices interpret a message differently; addressing as the category that identifies source and destination; and standardization as the basis for interoperability across manufacturers.
+
+### 2.2 — Protocols
+
+A network request requires several protocols, each contributing a particular function. No single protocol performs every communication task.
+
+Protocol roles reviewed in the Cisco activity:
+
+- **Local network communication:** Ethernet and Wi-Fi.
+- **Network and application services:** DHCP, DNS, and HTTP.
+- **Addressing and forwarding:** IP.
+- **Application delivery / transport:** TCP and UDP.
+- **Secure communication:** TLS.
+- **Reliability:** Protocol mechanisms can detect missing data and use acknowledgments or retransmissions where applicable.
+- **Sequencing:** Helps place received data in the correct order.
+- **Route exchange:** OSPF and BGP allow routers to exchange information about paths to destination networks.
+
+**Activity evidence:** “Build the Protocol Team” completed; Cisco course outline showed section 2.2 at 3/3.
+
+### 2.3 — Protocol Suites
+
+A protocol suite is a group of complementary protocols that work together to support communication. The TCP/IP protocol suite provides the framework used for communication across local networks and interconnected networks.
+
+Key distinction reinforced:
+
+- **Ethernet and Wi-Fi** provide local network communication over wired or wireless LAN technologies.
+- **IP** provides logical addressing and forwarding between networks.
+- Protocols work together; they do not replace one another simply because they operate at different parts of the communication path.
+
+Historical and development topics covered in the section included the evolution of protocols, ARPANET and the Internet, the development of Ethernet and Wi-Fi, and the TCP/IP protocol suite.
+
+**Activity evidence:** “Two Problems, Two Solutions” completed. The activity reinforced that local network delivery and communication across interconnected networks are separate but complementary functions. Cisco course outline showed section 2.3 at 6/6.
 
 ## Practical work
 
-_Add Packet Tracer activities, topology diagrams, configurations, and screenshots after completing them._
+- Cisco NetAcad sections 2.0, 2.1, 2.2, and 2.3 completed.
+- The 2.1 “The Breakdown” activity was completed (seven communication breakdowns).
+- The 2.2 “Build the Protocol Team” activity was completed.
+- The 2.3 “Two Problems, Two Solutions” activity was completed.
+- **Packet Tracer:** No Module 2 Packet Tracer lab has been recorded yet.
+- **Evidence:** User-provided Cisco screenshots were reviewed in the study conversation. They have not been uploaded to this repository.
 
 ## Verification and troubleshooting
 
-_Record commands, observed results, issues, root causes, and resolutions._
+The user's reinforcement responses for section 2.1 correctly identified:
+- Encoding when two devices cannot interpret a message consistently.
+- Addressing when information must reach a specific destination.
+- Standardization as the basis for interoperability among devices from different manufacturers.
+
+Course completion of sections 2.0–2.3 is recorded separately from practical Packet Tracer competence. The Module 2 exam has not been reported as attempted or passed.
 
 ## Knowledge check and reflection
 
-_Record independent recall, explanation, and application checks. Do not include live graded assessment answers._
+- **Course sections completed:** 2.0–2.3.
+- **Cisco section scores/progress shown:** 2.0 (3/3), 2.1 (5/5), 2.2 (3/3), 2.3 (6/6).
+- **Next action:** Continue in official Cisco order with 2.4 — Standards Organizations.
+- Do not mark Module 2 complete until all remaining sections and the relevant module assessment have been completed and confirmed.
