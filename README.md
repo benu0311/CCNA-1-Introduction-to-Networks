@@ -4,7 +4,7 @@ A practical learning portfolio documenting my progress through **Cisco Networkin
 
 This repository turns course concepts into evidence of understanding through original notes, network diagrams, Packet Tracer activities, device configurations, verification results, and troubleshooting documentation.
 
-> **Learning status (30 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module 1 exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **in progress**: Cisco sections 2.0–2.5 are complete, and the next lesson is **2.6 Data Encapsulation**. The latest Cisco course outline showed Module 2 at **55%**. No Packet Tracer lab has yet been recorded for Modules 1 or 2; course progress and practical competence are tracked separately.
+> **Learning status (30 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module 1 exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **in progress**: Cisco sections 2.0–2.5 are complete, and the next lesson is **2.6 Data Encapsulation**. The last overall percentage captured was **55% before section 2.5 was completed**; a newer overall percentage has not yet been recorded. No Packet Tracer lab has yet been recorded for Modules 1 or 2; course progress and practical competence are tracked separately.
 
 ## Learning objectives
 
