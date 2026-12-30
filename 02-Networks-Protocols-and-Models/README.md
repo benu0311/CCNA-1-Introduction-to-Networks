@@ -114,6 +114,8 @@ Studied why layered models are used, the OSI reference model, and the TCP/IP pro
 - The 2.1 “The Breakdown” activity was completed (seven communication breakdowns).
 - The 2.2 “Build the Protocol Team” activity was completed.
 - The 2.3 “Two Problems, Two Solutions” activity was completed.
+- The 2.4 “Is This a Real Standard?” activity was completed (8/8 scenarios).
+- The 2.5 “Build the Stack” activity was completed, mapping the four TCP/IP layers to the seven OSI layers.
 - **Packet Tracer:** No Module 2 Packet Tracer lab has been recorded yet.
 - **Evidence:** User-provided Cisco screenshots were reviewed in the study conversation. They have not been uploaded to this repository.
 
@@ -124,11 +126,11 @@ The user's reinforcement responses for section 2.1 correctly identified:
 - Addressing when information must reach a specific destination.
 - Standardization as the basis for interoperability among devices from different manufacturers.
 
-Course completion of sections 2.0–2.3 is recorded separately from practical Packet Tracer competence. The Module 2 exam has not been reported as attempted or passed.
+Course completion of sections 2.0–2.5 is recorded separately from practical Packet Tracer competence. The Module 2 exam has not been reported as attempted or passed.
 
 ## Knowledge check and reflection
 
 - **Course sections completed:** 2.0–2.5.
-- **Cisco section scores/progress shown:** 2.0 (3/3), 2.1 (5/5), 2.2 (3/3), 2.3 (6/6).
+- **Cisco section scores/progress shown:** 2.0 (3/3), 2.1 (5/5), 2.2 (3/3), 2.3 (6/6), 2.4 (4/4), and 2.5 (4/4).
 - **Next action:** Continue in official Cisco order with 2.6 — Data Encapsulation.
 - Do not mark Module 2 complete until all remaining sections and the relevant module assessment have been completed and confirmed.
