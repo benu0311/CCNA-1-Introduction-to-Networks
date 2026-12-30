@@ -1,8 +1,8 @@
 # Module 02: Networks, Protocols, and Models
 
 **Status:** In progress  
-**Latest checkpoint:** Cisco sections 2.0–2.4 completed  
-**Next lesson:** 2.5 — Reference Models  
+**Latest checkpoint:** Cisco sections 2.0–2.5 completed  
+**Next lesson:** 2.6 — Data Encapsulation  
 **Latest course-outline progress:** 55% (as shown in the user's Cisco NetAcad screenshot on 2026-12-30)
 
 ## Module objective
@@ -18,8 +18,8 @@ Explain how network protocols enable devices to access local and remote network 
 | 2.2 | Protocols | **Completed — 3/3** |
 | 2.3 | Protocol Suites | **Completed — 6/6** |
 | 2.4 | Standards Organizations | **Completed — 4/4; activity 8/8** |
-| 2.5 | Reference Models | Next — not started |
-| 2.6 | Data Encapsulation | Not started |
+| 2.5 | Reference Models | **Completed — 4/4; Build the Stack activity complete** |
+| 2.6 | Data Encapsulation | Next — not started |
 | 2.7 | IP and Ethernet Primer | Not started |
 | 2.8 | Summary | Not started |
 
@@ -93,9 +93,24 @@ Key ideas reinforced:
 
 **Activity evidence:** Completed “Is This a Real Standard?” with all 8 of 8 scenarios complete. Cisco course outline showed section 2.4 at 4/4.
 
+### 2.5 — Reference Models
+
+Studied why layered models are used, the OSI reference model, and the TCP/IP protocol model. The completed “Build the Stack” activity mapped each TCP/IP layer to its corresponding OSI layer.
+
+| TCP/IP layer | Corresponding OSI layer(s) | Main role |
+|---|---|---|
+| Application | 7 — Application; 6 — Presentation; 5 — Session | Provides network services to user applications; OSI separates application services, data representation, and session management. |
+| Transport | 4 — Transport | End-to-end application delivery and port-based communication. |
+| Internet | 3 — Network | Logical addressing and routing between networks. |
+| Network Access | 2 — Data Link; 1 — Physical | Local frame delivery and transmission over the physical medium. |
+
+**Key distinction:** TCP/IP groups communication functions into four implementation-oriented layers, while OSI separates them into seven layers to support conceptual analysis and troubleshooting.
+
+**Activity evidence:** “Build the Stack” completed; Cisco course outline showed section 2.5 at 4/4.
+
 ## Practical work
 
-- Cisco NetAcad sections 2.0, 2.1, 2.2, 2.3, and 2.4 completed.
+- Cisco NetAcad sections 2.0, 2.1, 2.2, 2.3, 2.4, and 2.5 completed.
 - The 2.1 “The Breakdown” activity was completed (seven communication breakdowns).
 - The 2.2 “Build the Protocol Team” activity was completed.
 - The 2.3 “Two Problems, Two Solutions” activity was completed.
@@ -113,7 +128,7 @@ Course completion of sections 2.0–2.3 is recorded separately from practical Pa
 
 ## Knowledge check and reflection
 
-- **Course sections completed:** 2.0–2.4.
+- **Course sections completed:** 2.0–2.5.
 - **Cisco section scores/progress shown:** 2.0 (3/3), 2.1 (5/5), 2.2 (3/3), 2.3 (6/6).
-- **Next action:** Continue in official Cisco order with 2.5 — Reference Models.
+- **Next action:** Continue in official Cisco order with 2.6 — Data Encapsulation.
 - Do not mark Module 2 complete until all remaining sections and the relevant module assessment have been completed and confirmed.
