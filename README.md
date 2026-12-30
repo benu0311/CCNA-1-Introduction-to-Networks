@@ -2,9 +2,9 @@
 
 A practical learning portfolio documenting my progress through **Cisco Networking Academy — CCNA 1: Introduction to Networks (v8)**.
 
-This repository is where I will turn course concepts into evidence of understanding through original notes, network diagrams, Packet Tracer activities, device configurations, verification results, and troubleshooting documentation.
+This repository turns course concepts into evidence of understanding through original notes, network diagrams, Packet Tracer activities, device configurations, verification results, and troubleshooting documentation.
 
-> **Learning status (28 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module Exam was passed with **100%** (70% required). Next in the official sequence: Module 2 — Networks, Protocols, and Models. Practical Packet Tracer lab evidence for Module 1 has not yet been recorded; course completion and practical competence are tracked separately.
+> **Learning status (30 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module 1 exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **in progress**: Cisco sections 2.0–2.3 are complete, and the next lesson is **2.4 Standards Organizations**. The latest Cisco course outline showed Module 2 at **44%**. No Packet Tracer lab has yet been recorded for Modules 1 or 2; course progress and practical competence are tracked separately.
 
 ## Learning objectives
 
@@ -19,24 +19,45 @@ This repository is where I will turn course concepts into evidence of understand
 | # | Module | Status |
 |---:|---|---|
 | 01 | Introducing the Network | **Completed — Module Exam 100%** |
-| 02 | Networks, Protocols, and Models | Next — not yet started |
+| 02 | Networks, Protocols, and Models | **In progress — Sections 2.0–2.3 complete; next 2.4** |
 | 03 | The Physical Layer | Not started |
 | 04 | Number Systems | Not started |
 | 05 | The Data Link Layer | Not started |
-| 06 | Ethernet Switching | Not started |
+| 06 | Ethernet LANs | Not started |
 | 07 | Basic Network Device Configuration | Not started |
 | 08 | Address Resolution | Not started |
-| 09 | The Network Layer | Not started |
+| 09 | IP at the Network Layer | Not started |
 | 10 | IPv4 Addressing | Not started |
 | 11 | IPv6 Addressing | Not started |
-| 12 | Routing | Not started |
+| 12 | Routing and Router Configuration | Not started |
 | 13 | ICMP | Not started |
-| 14 | The Transport Layer | Not started |
-| 15 | The Application Layer | Not started |
+| 14 | Transport Layer | Not started |
+| 15 | Application Layer | Not started |
 | 16 | Network Security Fundamentals | Not started |
-| 17 | Build and Troubleshoot a Small Network | Not started |
+| 17 | Implement and Troubleshoot a Small Network | Not started |
 
 *Module labels are concise portfolio headings; Cisco Networking Academy remains the source of the official curriculum and activities.*
+
+## Current Module 2 checkpoint
+
+| Cisco section | Topic | Course status |
+|---|---|---|
+| 2.0 | Introduction | Completed (3/3) |
+| 2.1 | Device Communication Rules | Completed (5/5) |
+| 2.2 | Protocols | Completed (3/3) |
+| 2.3 | Protocol Suites | Completed (6/6) |
+| 2.4 | Standards Organizations | Next — not started |
+| 2.5 | Reference Models | Not started |
+| 2.6 | Data Encapsulation | Not started |
+| 2.7 | IP and Ethernet Primer | Not started |
+| 2.8 | Summary | Not started |
+
+### Concepts reinforced so far
+
+- **Communication rules:** Protocols define compatible rules for addressing, encoding, formatting, message size, timing, delivery, and error handling. Not every protocol defines every rule.
+- **Standardization:** Devices from different manufacturers can interoperate when they implement compatible standards and protocols.
+- **Protocols working together:** A single request relies on multiple protocols with different functions. Examples reviewed include Ethernet/Wi-Fi for local communication; IP for addressing and forwarding; TCP/UDP for transport; DHCP, DNS and HTTP for network/application services; and TLS for secure communication.
+- **Protocol suites:** A suite groups complementary protocols. The TCP/IP suite supports end-to-end communication across local and interconnected networks. Ethernet/Wi-Fi handle local network delivery while IP supports communication across networks.
 
 ## Repository structure
 
