@@ -4,7 +4,7 @@ A practical learning portfolio documenting my progress through **Cisco Networkin
 
 This repository turns course concepts into evidence of understanding through original notes, network diagrams, Packet Tracer activities, device configurations, verification results, and troubleshooting documentation.
 
-> **Learning status (30 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module 1 exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **in progress**: Cisco sections 2.0–2.4 are complete, and the next lesson is **2.5 Reference Models**. The latest Cisco course outline showed Module 2 at **55%**. No Packet Tracer lab has yet been recorded for Modules 1 or 2; course progress and practical competence are tracked separately.
+> **Learning status (30 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module 1 exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **in progress**: Cisco sections 2.0–2.5 are complete, and the next lesson is **2.6 Data Encapsulation**. The latest Cisco course outline showed Module 2 at **55%**. No Packet Tracer lab has yet been recorded for Modules 1 or 2; course progress and practical competence are tracked separately.
 
 ## Learning objectives
 
@@ -19,7 +19,7 @@ This repository turns course concepts into evidence of understanding through ori
 | # | Module | Status |
 |---:|---|---|
 | 01 | Introducing the Network | **Completed — Module Exam 100%** |
-| 02 | Networks, Protocols, and Models | **In progress — Sections 2.0–2.4 complete; next 2.5** |
+| 02 | Networks, Protocols, and Models | **In progress — Sections 2.0–2.5 complete; next 2.6** |
 | 03 | The Physical Layer | Not started |
 | 04 | Number Systems | Not started |
 | 05 | The Data Link Layer | Not started |
@@ -47,8 +47,8 @@ This repository turns course concepts into evidence of understanding through ori
 | 2.2 | Protocols | Completed (3/3) |
 | 2.3 | Protocol Suites | Completed (6/6) |
 | 2.4 | Standards Organizations | Completed (4/4; activity 8/8) |
-| 2.5 | Reference Models | Next — not started |
-| 2.6 | Data Encapsulation | Not started |
+| 2.5 | Reference Models | Completed (4/4; Build the Stack activity complete) |
+| 2.6 | Data Encapsulation | Next — not started |
 | 2.7 | IP and Ethernet Primer | Not started |
 | 2.8 | Summary | Not started |
 
@@ -58,6 +58,21 @@ This repository turns course concepts into evidence of understanding through ori
 - **Standardization:** Devices from different manufacturers can interoperate when they implement compatible standards and protocols.
 - **Protocols working together:** A single request relies on multiple protocols with different functions. Examples reviewed include Ethernet/Wi-Fi for local communication; IP for addressing and forwarding; TCP/UDP for transport; DHCP, DNS and HTTP for network/application services; and TLS for secure communication.
 - **Protocol suites:** A suite groups complementary protocols. The TCP/IP suite supports end-to-end communication across local and interconnected networks. Ethernet/Wi-Fi handle local network delivery while IP supports communication across networks.
+
+### 2.5 — Reference Models
+
+Studied why layered models are used, the OSI reference model, and the TCP/IP protocol model. The completed “Build the Stack” activity mapped each TCP/IP layer to its corresponding OSI layer.
+
+| TCP/IP layer | Corresponding OSI layer(s) | Main role |
+|---|---|---|
+| Application | 7 — Application; 6 — Presentation; 5 — Session | Provides network services to user applications; OSI separates application services, data representation, and session management. |
+| Transport | 4 — Transport | End-to-end application delivery and port-based communication. |
+| Internet | 3 — Network | Logical addressing and routing between networks. |
+| Network Access | 2 — Data Link; 1 — Physical | Local frame delivery and transmission over the physical medium. |
+
+**Key distinction:** TCP/IP groups communication functions into four implementation-oriented layers, while OSI separates them into seven layers to support conceptual analysis and troubleshooting.
+
+**Activity evidence:** “Build the Stack” completed; Cisco course outline showed section 2.5 at 4/4.
 
 ### 2.4 — Standards Organizations
 
