@@ -1,9 +1,9 @@
 # Module 02: Networks, Protocols, and Models
 
 **Status:** In progress  
-**Latest checkpoint:** Cisco sections 2.0–2.3 completed  
-**Next lesson:** 2.4 — Standards Organizations  
-**Latest course-outline progress:** 44% (as shown in the user's Cisco NetAcad screenshot on 2026-12-30)
+**Latest checkpoint:** Cisco sections 2.0–2.4 completed  
+**Next lesson:** 2.5 — Reference Models  
+**Latest course-outline progress:** 55% (as shown in the user's Cisco NetAcad screenshot on 2026-12-30)
 
 ## Module objective
 
@@ -17,8 +17,8 @@ Explain how network protocols enable devices to access local and remote network 
 | 2.1 | Device Communication Rules | **Completed — 5/5** |
 | 2.2 | Protocols | **Completed — 3/3** |
 | 2.3 | Protocol Suites | **Completed — 6/6** |
-| 2.4 | Standards Organizations | Next — not started |
-| 2.5 | Reference Models | Not started |
+| 2.4 | Standards Organizations | **Completed — 4/4; activity 8/8** |
+| 2.5 | Reference Models | Next — not started |
 | 2.6 | Data Encapsulation | Not started |
 | 2.7 | IP and Ethernet Primer | Not started |
 | 2.8 | Summary | Not started |
@@ -80,9 +80,22 @@ Historical and development topics covered in the section included the evolution 
 
 **Activity evidence:** “Two Problems, Two Solutions” completed. The activity reinforced that local network delivery and communication across interconnected networks are separate but complementary functions. Cisco course outline showed section 2.3 at 6/6.
 
+### 2.4 — Standards Organizations
+
+Reviewed open standards, Internet standards and Requests for Comments (RFCs), standards for network media and communications, and the roles of standards organizations.
+
+Key ideas reinforced:
+
+- Open standards support interoperability between products and technologies from different vendors.
+- Internet-Drafts are works in progress and should not be confused with finalized standards.
+- IETF standards work includes discussion, testing, review, and publication.
+- Different standards organizations contribute different technical roles; no single organization defines every aspect of network communication.
+
+**Activity evidence:** Completed “Is This a Real Standard?” with all 8 of 8 scenarios complete. Cisco course outline showed section 2.4 at 4/4.
+
 ## Practical work
 
-- Cisco NetAcad sections 2.0, 2.1, 2.2, and 2.3 completed.
+- Cisco NetAcad sections 2.0, 2.1, 2.2, 2.3, and 2.4 completed.
 - The 2.1 “The Breakdown” activity was completed (seven communication breakdowns).
 - The 2.2 “Build the Protocol Team” activity was completed.
 - The 2.3 “Two Problems, Two Solutions” activity was completed.
@@ -100,7 +113,7 @@ Course completion of sections 2.0–2.3 is recorded separately from practical Pa
 
 ## Knowledge check and reflection
 
-- **Course sections completed:** 2.0–2.3.
+- **Course sections completed:** 2.0–2.4.
 - **Cisco section scores/progress shown:** 2.0 (3/3), 2.1 (5/5), 2.2 (3/3), 2.3 (6/6).
-- **Next action:** Continue in official Cisco order with 2.4 — Standards Organizations.
+- **Next action:** Continue in official Cisco order with 2.5 — Reference Models.
 - Do not mark Module 2 complete until all remaining sections and the relevant module assessment have been completed and confirmed.
