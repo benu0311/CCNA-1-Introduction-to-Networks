@@ -4,7 +4,7 @@ A practical learning portfolio documenting my progress through **Cisco Networkin
 
 This repository turns course concepts into evidence of understanding through original notes, network diagrams, Packet Tracer activities, device configurations, verification results, and troubleshooting documentation.
 
-> **Learning status (30 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module 1 exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **in progress**: Cisco sections 2.0–2.3 are complete, and the next lesson is **2.4 Standards Organizations**. The latest Cisco course outline showed Module 2 at **44%**. No Packet Tracer lab has yet been recorded for Modules 1 or 2; course progress and practical competence are tracked separately.
+> **Learning status (30 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module 1 exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **in progress**: Cisco sections 2.0–2.4 are complete, and the next lesson is **2.5 Reference Models**. The latest Cisco course outline showed Module 2 at **55%**. No Packet Tracer lab has yet been recorded for Modules 1 or 2; course progress and practical competence are tracked separately.
 
 ## Learning objectives
 
@@ -19,7 +19,7 @@ This repository turns course concepts into evidence of understanding through ori
 | # | Module | Status |
 |---:|---|---|
 | 01 | Introducing the Network | **Completed — Module Exam 100%** |
-| 02 | Networks, Protocols, and Models | **In progress — Sections 2.0–2.3 complete; next 2.4** |
+| 02 | Networks, Protocols, and Models | **In progress — Sections 2.0–2.4 complete; next 2.5** |
 | 03 | The Physical Layer | Not started |
 | 04 | Number Systems | Not started |
 | 05 | The Data Link Layer | Not started |
@@ -46,8 +46,8 @@ This repository turns course concepts into evidence of understanding through ori
 | 2.1 | Device Communication Rules | Completed (5/5) |
 | 2.2 | Protocols | Completed (3/3) |
 | 2.3 | Protocol Suites | Completed (6/6) |
-| 2.4 | Standards Organizations | Next — not started |
-| 2.5 | Reference Models | Not started |
+| 2.4 | Standards Organizations | Completed (4/4; activity 8/8) |
+| 2.5 | Reference Models | Next — not started |
 | 2.6 | Data Encapsulation | Not started |
 | 2.7 | IP and Ethernet Primer | Not started |
 | 2.8 | Summary | Not started |
@@ -58,6 +58,12 @@ This repository turns course concepts into evidence of understanding through ori
 - **Standardization:** Devices from different manufacturers can interoperate when they implement compatible standards and protocols.
 - **Protocols working together:** A single request relies on multiple protocols with different functions. Examples reviewed include Ethernet/Wi-Fi for local communication; IP for addressing and forwarding; TCP/UDP for transport; DHCP, DNS and HTTP for network/application services; and TLS for secure communication.
 - **Protocol suites:** A suite groups complementary protocols. The TCP/IP suite supports end-to-end communication across local and interconnected networks. Ethernet/Wi-Fi handle local network delivery while IP supports communication across networks.
+
+### 2.4 — Standards Organizations
+
+Reviewed open standards, Internet standards and Requests for Comments (RFCs), standards for network media and communications, and the roles of standards organizations. Open standards support interoperability; Internet-Drafts are works in progress; IETF standards work includes discussion, testing, review, and publication; and different organizations contribute different technical roles rather than one organization defining every aspect of networking.
+
+**Activity evidence:** Completed “Is This a Real Standard?” with all 8 of 8 scenarios complete. Cisco course outline showed section 2.4 at 4/4.
 
 ## Repository structure
 
