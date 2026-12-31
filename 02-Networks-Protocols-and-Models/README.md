@@ -1,9 +1,9 @@
 # Module 02: Networks, Protocols, and Models
 
 **Status:** In progress  
-**Latest checkpoint:** Cisco sections 2.0–2.5 completed  
-**Next lesson:** 2.6 — Data Encapsulation  
-**Last recorded overall course progress:** 55% (captured before section 2.5 completion; current overall percentage not yet captured)
+**Latest checkpoint:** Cisco sections 2.0–2.6 completed  
+**Next lesson:** 2.7 — IP and Ethernet Primer  
+**Last recorded overall course progress:** 55% was captured before section 2.5 completion; the latest overall percentage after 2.6 has not yet been captured
 
 ## Module objective
 
@@ -19,8 +19,8 @@ Explain how network protocols enable devices to access local and remote network 
 | 2.3 | Protocol Suites | **Completed — 6/6** |
 | 2.4 | Standards Organizations | **Completed — 4/4; activity 8/8** |
 | 2.5 | Reference Models | **Completed — 4/4; Build the Stack activity complete** |
-| 2.6 | Data Encapsulation | Next — not started |
-| 2.7 | IP and Ethernet Primer | Not started |
+| 2.6 | Data Encapsulation | **Completed — 4/4; Traveling Letter 7/7; Packet Tracer completed** |
+| 2.7 | IP and Ethernet Primer | **Next** |
 | 2.8 | Summary | Not started |
 
 ## Original notes
@@ -134,3 +134,15 @@ Course completion of sections 2.0–2.5 is recorded separately from practical Pa
 - **Cisco section scores/progress shown:** 2.0 (3/3), 2.1 (5/5), 2.2 (3/3), 2.3 (6/6), 2.4 (4/4), and 2.5 (4/4).
 - **Next action:** Continue in official Cisco order with 2.6 — Data Encapsulation.
 - Do not mark Module 2 complete until all remaining sections and the relevant module assessment have been completed and confirmed.
+
+
+### 2.6 — Data Encapsulation
+
+Studied why data is sent in pieces and how protocol information is added during encapsulation and removed in reverse order during de-encapsulation at the receiving host.
+
+**Key idea:** Each layer treats the complete PDU from the layer above as data, adds the protocol information required for its own function, and passes the resulting PDU down the stack. At the destination, the receiving host removes the protocol information in reverse order as data moves up the stack.
+
+**Activity evidence:** Completed “The Traveling Letter” with all 7 of 7 checkpoints. The activity traced one piece of application data as protocol information was added for transmission and removed at the receiving host.
+
+**Packet Tracer practical:** Completed “Investigate the TCP/IP and OSI Models in Action.” Packet Tracer displayed “Congratulations Guest! You completed the activity.” This is recorded as completed practical evidence for section 2.6.
+
