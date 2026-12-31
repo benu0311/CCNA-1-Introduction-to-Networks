@@ -110,13 +110,13 @@ Studied why layered models are used, the OSI reference model, and the TCP/IP pro
 
 ## Practical work
 
-- Cisco NetAcad sections 2.0, 2.1, 2.2, 2.3, 2.4, and 2.5 completed.
+- Cisco NetAcad sections 2.0–2.6 completed.
 - The 2.1 “The Breakdown” activity was completed (seven communication breakdowns).
 - The 2.2 “Build the Protocol Team” activity was completed.
 - The 2.3 “Two Problems, Two Solutions” activity was completed.
 - The 2.4 “Is This a Real Standard?” activity was completed (8/8 scenarios).
 - The 2.5 “Build the Stack” activity was completed, mapping the four TCP/IP layers to the seven OSI layers.
-- **Packet Tracer:** No Module 2 Packet Tracer lab has been recorded yet.
+- **Packet Tracer:** Completed the section 2.6 activity “Investigate the TCP/IP and OSI Models in Action”; Packet Tracer displayed its completion confirmation.
 - **Evidence:** User-provided Cisco screenshots were reviewed in the study conversation. They have not been uploaded to this repository.
 
 ## Verification and troubleshooting
@@ -132,7 +132,7 @@ Course completion of sections 2.0–2.5 is recorded separately from practical Pa
 
 - **Course sections completed:** 2.0–2.5.
 - **Cisco section scores/progress shown:** 2.0 (3/3), 2.1 (5/5), 2.2 (3/3), 2.3 (6/6), 2.4 (4/4), and 2.5 (4/4).
-- **Next action:** Continue in official Cisco order with 2.6 — Data Encapsulation.
+- **Next action:** Continue in official Cisco order with 2.7 — IP and Ethernet Primer.
 - Do not mark Module 2 complete until all remaining sections and the relevant module assessment have been completed and confirmed.
 
 
