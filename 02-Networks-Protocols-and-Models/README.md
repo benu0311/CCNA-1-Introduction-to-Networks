@@ -1,9 +1,9 @@
 # Module 02: Networks, Protocols, and Models
 
-**Status:** In progress  
-**Latest checkpoint:** Cisco sections 2.0–2.6 completed  
-**Next lesson:** 2.7 — IP and Ethernet Primer  
-**Last recorded overall course progress:** 55% was captured before section 2.5 completion; the latest overall percentage after 2.6 has not yet been captured
+**Status:** Completed  
+**Latest checkpoint:** Cisco sections 2.0–2.8 completed  
+**Module exam:** Passed — 100%  
+**Overall module progress:** 100%
 
 ## Module objective
 
@@ -20,8 +20,8 @@ Explain how network protocols enable devices to access local and remote network 
 | 2.4 | Standards Organizations | **Completed — 4/4; activity 8/8** |
 | 2.5 | Reference Models | **Completed — 4/4; Build the Stack activity complete** |
 | 2.6 | Data Encapsulation | **Completed — 4/4; Traveling Letter 7/7; Packet Tracer completed** |
-| 2.7 | IP and Ethernet Primer | **Next** |
-| 2.8 | Summary | Not started |
+| 2.7 | IP and Ethernet Primer | **Completed — 9/9; Delivery Address Pair 4/4** |
+| 2.8 | Summary | **Completed — 2/2** |
 
 ## Original notes
 
@@ -108,9 +108,20 @@ Studied why layered models are used, the OSI reference model, and the TCP/IP pro
 
 **Activity evidence:** “Build the Stack” completed; Cisco course outline showed section 2.5 at 4/4.
 
+### 2.7 — IP and Ethernet Primer
+
+Completed Cisco section 2.7 (9/9). The “Build the Delivery Address Pair” activity was completed with all 4 of 4 scenarios.
+
+**Key idea:** The destination IPv4 address identifies the final destination host. The destination MAC address identifies the interface that should receive the Ethernet frame on the sender's current local network. If the final destination is on another network, the sender forwards the frame to its default gateway; the destination IP remains that of the remote host while the destination MAC is the gateway's local interface address.
+
+### 2.8 — Summary and Module Exam
+
+Completed Cisco section 2.8 (2/2). The separate 20-question Module 2 exam was passed with **100%**. The Cisco course outline showed Module 2 at 100%.
+
 ## Practical work
 
-- Cisco NetAcad sections 2.0–2.6 completed.
+- Cisco NetAcad sections 2.0–2.8 completed.
+- The Module 2 exam was passed with 100%.
 - The 2.1 “The Breakdown” activity was completed (seven communication breakdowns).
 - The 2.2 “Build the Protocol Team” activity was completed.
 - The 2.3 “Two Problems, Two Solutions” activity was completed.
@@ -126,14 +137,15 @@ The user's reinforcement responses for section 2.1 correctly identified:
 - Addressing when information must reach a specific destination.
 - Standardization as the basis for interoperability among devices from different manufacturers.
 
-Course completion of sections 2.0–2.5 is recorded separately from practical Packet Tracer competence. The Module 2 exam has not been reported as attempted or passed.
+Course completion, practical activity completion, and conceptual verification are recorded separately. Module 2's 20-question exam was passed with 100%.
 
 ## Knowledge check and reflection
 
 - **Course sections completed:** 2.0–2.5.
 - **Cisco section scores/progress shown:** 2.0 (3/3), 2.1 (5/5), 2.2 (3/3), 2.3 (6/6), 2.4 (4/4), and 2.5 (4/4).
-- **Next action:** Continue in official Cisco order with 2.7 — IP and Ethernet Primer.
-- Do not mark Module 2 complete until all remaining sections and the relevant module assessment have been completed and confirmed.
+- **Conceptual verification:** Reinforcement assessment on OSI/TCP/IP layered models, encapsulation, de-encapsulation, and PDU names was passed in the study conversation.
+- **Next action:** Proceed to Module 3 — The Physical Layer, beginning with the official Cisco introduction.
+- Module 2 is complete; do not mark later modules complete until their sections and assessments are confirmed.
 
 
 ### 2.6 — Data Encapsulation
