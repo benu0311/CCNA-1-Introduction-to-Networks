@@ -141,8 +141,8 @@ Course completion, practical activity completion, and conceptual verification ar
 
 ## Knowledge check and reflection
 
-- **Course sections completed:** 2.0–2.5.
-- **Cisco section scores/progress shown:** 2.0 (3/3), 2.1 (5/5), 2.2 (3/3), 2.3 (6/6), 2.4 (4/4), and 2.5 (4/4).
+- **Course sections completed:** 2.0–2.8.
+- **Cisco section scores/progress shown:** 2.0 (3/3), 2.1 (5/5), 2.2 (3/3), 2.3 (6/6), 2.4 (4/4), 2.5 (4/4), 2.6 (4/4), 2.7 (9/9), and 2.8 (2/2).
 - **Conceptual verification:** Reinforcement assessment on OSI/TCP/IP layered models, encapsulation, de-encapsulation, and PDU names was passed in the study conversation.
 - **Next action:** Proceed to Module 3 — The Physical Layer, beginning with the official Cisco introduction.
 - Module 2 is complete; do not mark later modules complete until their sections and assessments are confirmed.
