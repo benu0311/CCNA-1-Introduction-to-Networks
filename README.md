@@ -4,7 +4,7 @@ A practical learning portfolio documenting my progress through **Cisco Networkin
 
 This repository turns course concepts into evidence of understanding through original notes, network diagrams, Packet Tracer activities, device configurations, verification results, and troubleshooting documentation.
 
-> **Learning status (31 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module 1 exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **in progress**: Cisco sections 2.0–2.5 are complete, and the next lesson is **2.6 Data Encapsulation**. The last overall percentage captured was **55% before section 2.5 was completed**; a newer overall percentage has not yet been recorded. A Module 2 Packet Tracer activity is now completed and recorded under section 2.6; no separate Module 1 Packet Tracer lab has been recorded.
+> **Learning status (31 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module 1 exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **completed**. All Cisco sections 2.0–2.8 are complete, and the separate Module 2 exam was passed with **100%**. Section 2.6 included the Traveling Letter activity (7/7 checkpoints) and a completed Packet Tracer activity. Section 2.7 was completed (9/9), including the “Build the Delivery Address Pair” activity (4/4 scenarios). Section 2.8 was completed (2/2). The latest course outline shows Module 2 at 100%. No separate Module 1 Packet Tracer lab has been recorded.
 
 ## Learning objectives
 
@@ -19,7 +19,7 @@ This repository turns course concepts into evidence of understanding through ori
 | # | Module | Status |
 |---:|---|---|
 | 01 | Introducing the Network | **Completed — Module Exam 100%** |
-| 02 | Networks, Protocols, and Models | **In progress — Sections 2.0–2.6 complete; next 2.7** |
+| 02 | Networks, Protocols, and Models | **Completed — all sections; Module Exam 100%** |
 | 03 | The Physical Layer | Not started |
 | 04 | Number Systems | Not started |
 | 05 | The Data Link Layer | Not started |
@@ -40,6 +40,8 @@ This repository turns course concepts into evidence of understanding through ori
 
 ## Current Module 2 checkpoint
 
+**Module result:** All sections 2.0–2.8 completed. The separate 20-question Module 2 exam was passed with **100%**. The course outline showed Module 2 at 100%.
+
 | Cisco section | Topic | Course status |
 |---|---|---|
 | 2.0 | Introduction | Completed (3/3) |
@@ -49,8 +51,16 @@ This repository turns course concepts into evidence of understanding through ori
 | 2.4 | Standards Organizations | Completed (4/4; activity 8/8) |
 | 2.5 | Reference Models | Completed (4/4; Build the Stack activity complete) |
 | 2.6 | Data Encapsulation | Completed (4/4; Traveling Letter 7/7; Packet Tracer completed) |
-| 2.7 | IP and Ethernet Primer | Next |
-| 2.8 | Summary | Not started |
+| 2.7 | IP and Ethernet Primer | Completed (9/9; Delivery Address Pair 4/4) |
+| 2.8 | Summary | Completed (2/2) |
+
+### 2.7 — IP and Ethernet Primer
+
+Completed Cisco section 2.7 (9/9). The “Build the Delivery Address Pair” activity was completed with all 4 of 4 scenarios. The activity reinforced the distinction between the final IPv4 destination and the local Ethernet destination: for a remote destination, the destination IP identifies the remote host, while the destination MAC identifies the local default gateway interface that should receive the frame on the sender's current LAN. For a local destination, both destination addresses identify the destination device.
+
+### 2.8 — Summary and Module Exam
+
+Completed Cisco section 2.8 (2/2). The separate 20-question Module 2 exam was passed with **100%**; the course outline showed Module 2 at 100%.
 
 ### Concepts reinforced so far
 
