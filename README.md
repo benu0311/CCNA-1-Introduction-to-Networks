@@ -4,7 +4,7 @@ A practical learning portfolio documenting my progress through **Cisco Networkin
 
 This repository turns course concepts into evidence of understanding through original notes, network diagrams, Packet Tracer activities, device configurations, verification results, and troubleshooting documentation.
 
-> **Learning status (31 December 2026):** Module 1 — Introducing the Network is completed. The separate 20-question Module 1 exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **completed**. All Cisco sections 2.0–2.8 are complete, and the separate Module 2 exam was passed with **100%**. Section 2.6 included the Traveling Letter activity (7/7 checkpoints) and a completed Packet Tracer activity. Section 2.7 was completed (9/9), including the “Build the Delivery Address Pair” activity (4/4 scenarios). Section 2.8 was completed (2/2). The latest course outline shows Module 2 at 100%. No separate Module 1 Packet Tracer lab has been recorded.
+> **Learning status (1 January 2027):** Module 1 — Introducing the Network is completed; the separate 20-question exam was passed with **100%** (70% required). Module 2 — Networks, Protocols, and Models is **completed**; all Cisco sections 2.0–2.8 are complete and the separate 20-question Module 2 exam was passed with **100%**. Module 2 practical evidence includes the section 2.6 Packet Tracer activity, section 2.7 “Build the Delivery Address Pair” (4/4 scenarios), and a Wireshark ICMP capture showing four Echo Request/Reply exchanges (eight displayed packets; selected packet Ethernet II → IPv4 → ICMP). Module 3 — The Physical Layer is **in progress at 33%**: sections 3.0 (2/2), 3.1 (3/3), and 3.2 (7/7) are complete. The “Signal Scope” activity is complete. Understanding is currently Developing while latency causes receive a further knowledge check. No separate Module 3 Packet Tracer lab has been confirmed.
 
 ## Learning objectives
 
@@ -20,7 +20,7 @@ This repository turns course concepts into evidence of understanding through ori
 |---:|---|---|
 | 01 | Introducing the Network | **Completed — Module Exam 100%** |
 | 02 | Networks, Protocols, and Models | **Completed — all sections; Module Exam 100%** |
-| 03 | The Physical Layer | Not started |
+| 03 | The Physical Layer | **In progress — 33%; sections 3.0–3.2 complete** |
 | 04 | Number Systems | Not started |
 | 05 | The Data Link Layer | Not started |
 | 06 | Ethernet LANs | Not started |
@@ -89,6 +89,28 @@ Studied why layered models are used, the OSI reference model, and the TCP/IP pro
 Reviewed open standards, Internet standards and Requests for Comments (RFCs), standards for network media and communications, and the roles of standards organizations. Open standards support interoperability; Internet-Drafts are works in progress; IETF standards work includes discussion, testing, review, and publication; and different organizations contribute different technical roles rather than one organization defining every aspect of networking.
 
 **Activity evidence:** Completed “Is This a Real Standard?” with all 8 of 8 scenarios complete. Cisco course outline showed section 2.4 at 4/4.
+
+## Current Module 3 checkpoint — The Physical Layer
+
+**Status:** In progress; Cisco course outline showed 33% after completing sections 3.0–3.2.
+
+| Cisco section | Topic | Confirmed status |
+|---|---|---|
+| 3.0 | Introduction | **Completed — 2/2** |
+| 3.1 | Physical Layer Purpose and Operation | **Completed — 3/3** |
+| 3.2 | Physical Layer Standards and Performance | **Completed — 7/7** |
+| 3.3 | Copper Cabling | Not started |
+| 3.4 | UTP Cabling | Not started |
+| 3.5 | Fiber-Optic Cabling | Not started |
+| 3.6 | Wireless Media and WLANs | Not started |
+| 3.7 | Physical Layer Troubleshooting | Not started |
+| 3.8 | Summary | Not started |
+
+The completed “Signal Scope” activity reinforced the distinction between encoding and signaling, and between bandwidth, throughput, goodput, and latency. It showed a 1 Gbps link with an observed packet arrival time of 85 ms, demonstrating that high capacity does not guarantee low delay. The section 3.1 understanding check identified the Ethernet connection between a wireless access point and the switch as the first wired connection to verify when wireless clients cannot reach the wired LAN.
+
+**Understanding status:** Developing. The comparison of 5 ms and 85 ms latency for a video call was answered correctly, but the causes of latency need one further focused check. No separate Module 3 Packet Tracer lab has yet been confirmed. Screenshots were reviewed in the study conversation but have not been uploaded as repository files.
+
+**Next:** Continue with Cisco section **3.3 — Copper Cabling**.
 
 ## Repository structure
 
