@@ -108,6 +108,16 @@ Studied why layered models are used, the OSI reference model, and the TCP/IP pro
 
 **Activity evidence:** “Build the Stack” completed; Cisco course outline showed section 2.5 at 4/4.
 
+### 2.6 — Data Encapsulation
+
+Studied why data is sent in pieces and how protocol information is added during encapsulation and removed in reverse order during de-encapsulation at the receiving host.
+
+**Key idea:** Each layer treats the complete PDU from the layer above as data, adds the protocol information required for its own function, and passes the resulting PDU down the stack. At the destination, the receiving host removes the protocol information in reverse order as data moves up the stack.
+
+**Activity evidence:** Completed “The Traveling Letter” with all 7 of 7 checkpoints. The activity traced one piece of application data as protocol information was added for transmission and removed at the receiving host.
+
+**Packet Tracer practical:** Completed “Investigate the TCP/IP and OSI Models in Action.” Packet Tracer displayed “Congratulations Guest! You completed the activity.” This is recorded as completed practical evidence for section 2.6.
+
 ### 2.7 — IP and Ethernet Primer
 
 Completed Cisco section 2.7 (9/9). The “Build the Delivery Address Pair” activity was completed with all 4 of 4 scenarios.
@@ -128,7 +138,8 @@ Completed Cisco section 2.8 (2/2). The separate 20-question Module 2 exam was pa
 - The 2.4 “Is This a Real Standard?” activity was completed (8/8 scenarios).
 - The 2.5 “Build the Stack” activity was completed, mapping the four TCP/IP layers to the seven OSI layers.
 - **Packet Tracer:** Completed the section 2.6 activity “Investigate the TCP/IP and OSI Models in Action”; Packet Tracer displayed its completion confirmation.
-- **Evidence:** User-provided Cisco screenshots were reviewed in the study conversation. They have not been uploaded to this repository.
+- **Wireshark:** Reviewed a capture with the display filter `icmp`. The packet list showed ICMP Echo Requests and Echo Replies between `192.168.1.26` and `192.168.1.56`: eight displayed packets, representing four request/reply exchanges. The selected packet was 74 bytes and its protocol details showed **Ethernet II → IPv4 → ICMP**. Wireshark reported 0 dropped packets.
+- **Evidence:** Cisco and Wireshark screenshots were reviewed in the study conversation. They have not been uploaded to this repository; no screenshot or PCAP file is claimed as a committed artifact.
 
 ## Verification and troubleshooting
 
@@ -137,7 +148,9 @@ The user's reinforcement responses for section 2.1 correctly identified:
 - Addressing when information must reach a specific destination.
 - Standardization as the basis for interoperability among devices from different manufacturers.
 
-Course completion, practical activity completion, and conceptual verification are recorded separately. Module 2's 20-question exam was passed with 100%.
+The Wireshark capture provides a practical observation of ICMP request/reply traffic and the Ethernet, IPv4, and ICMP protocol layers. The display filter `icmp` isolates ICMP packets for inspection. The capture shows successful request/reply exchanges between the two listed IPv4 addresses; it does not by itself establish the full route taken between the hosts.
+
+Course completion, quiz performance, practical activity completion, and conceptual understanding are recorded separately. Module 2's 20-question exam was passed with 100%.
 
 ## Knowledge check and reflection
 
@@ -146,15 +159,3 @@ Course completion, practical activity completion, and conceptual verification ar
 - **Conceptual verification:** Reinforcement assessment on OSI/TCP/IP layered models, encapsulation, de-encapsulation, and PDU names was passed in the study conversation.
 - **Next action:** Proceed to Module 3 — The Physical Layer, beginning with the official Cisco introduction.
 - Module 2 is complete; do not mark later modules complete until their sections and assessments are confirmed.
-
-
-### 2.6 — Data Encapsulation
-
-Studied why data is sent in pieces and how protocol information is added during encapsulation and removed in reverse order during de-encapsulation at the receiving host.
-
-**Key idea:** Each layer treats the complete PDU from the layer above as data, adds the protocol information required for its own function, and passes the resulting PDU down the stack. At the destination, the receiving host removes the protocol information in reverse order as data moves up the stack.
-
-**Activity evidence:** Completed “The Traveling Letter” with all 7 of 7 checkpoints. The activity traced one piece of application data as protocol information was added for transmission and removed at the receiving host.
-
-**Packet Tracer practical:** Completed “Investigate the TCP/IP and OSI Models in Action.” Packet Tracer displayed “Congratulations Guest! You completed the activity.” This is recorded as completed practical evidence for section 2.6.
-
